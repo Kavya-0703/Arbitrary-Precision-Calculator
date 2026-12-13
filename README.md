@@ -1,68 +1,101 @@
-
-# 🧮 Arbitrary Precision Calculator (APC) Using C
+# 🧮 Arbitrary Precision Calculator (APC)
 
 ## 📌 Project Overview
 
-The Arbitrary Precision Calculator (APC) is a C programming project developed to perform arithmetic operations on large integers that exceed the storage limits of standard built-in data types such as int and long.
+The Arbitrary Precision Calculator (APC) is a Data Structures and Algorithms project implemented using C programming. It performs arithmetic operations on large integers that exceed the storage limits of standard built-in data types.
 
-The project uses a Doubly Linked List (DLL) to represent and process large numbers digit by digit. Each node stores an individual digit along with pointers to the previous and next nodes, allowing efficient traversal in both directions.
+The project uses a Doubly Linked List (DLL) to represent large numbers digit by digit and implements arithmetic operations through linked-list-based algorithms.
 
-The calculator accepts operands and an arithmetic operator through command-line arguments, validates the inputs, converts the numbers into linked-list representations, performs the required arithmetic operation, and displays the result.
+It supports addition, subtraction, multiplication, and division using custom logic, demonstrating the practical application of data structures, pointer manipulation, dynamic memory allocation, and algorithmic problem-solving.
 
 ## ⚙️ Key Features
 
-• Large Number Representation: Stores large integers using a Doubly Linked List instead of relying on standard integer data types.
+• Large Number Representation: Uses a Doubly Linked List to store and process large integers without depending on standard integer data types.
 
-• Command-Line Input: Accepts two operands and an arithmetic operator through command-line arguments.
+• Addition: Performs digit-by-digit addition with carry propagation.
 
-• Input Validation: Validates the number of arguments, arithmetic operators, operand digits, and input formats.
+• Subtraction: Implements subtraction using borrow handling.
 
-• Addition: Performs digit-by-digit addition using carry propagation.
+• Multiplication: Uses partial products and repeated addition.
 
-• Subtraction: Performs digit-by-digit subtraction using borrow handling.
+• Division: Implements division using repeated subtraction to calculate quotient and remainder.
 
-• Multiplication: Implements multiplication using partial products and repeated addition.
+• Sign Handling: Handles positive and negative operands.
 
-• Division: Implements division using repeated subtraction to calculate the quotient and remainder.
+• Input Validation: Validates command-line arguments, operators, and operands.
 
-• Sign Handling: Handles positive and negative operands during arithmetic operations.
+• Division by Zero Validation: Prevents division by zero.
 
-• Result Management: Stores the calculated result in a separate Doubly Linked List.
+## 🛠️ Data Structures and Algorithms
 
-• Division by Zero Validation: Prevents invalid division operations when the divisor is zero.
+• Doubly Linked List: Represents large integers as individual digit nodes.
 
-## 🛠️ Technical Implementation
+• Dynamic Memory Allocation: Allocates memory dynamically for linked-list nodes.
 
-The project follows modular programming principles, with separate functions responsible for validation, number conversion, arithmetic operations, and result display.
+• Pointer Manipulation: Uses head and tail pointers to traverse and manage linked lists.
 
-### 1. Command-Line Argument Validation
+• Carry Propagation: Handles carry during addition.
 
-• Accepts operands and operators in the format: ./apc operand1 operator operand2.
+• Borrow Handling: Manages borrowing during subtraction.
 
-• Validates the number of command-line arguments.
+• Partial Product Algorithm: Generates intermediate results during multiplication.
 
-• Checks whether the operator is valid (+, -, *, /).
+• Repeated Subtraction: Calculates quotient digits during division.
 
-• Validates operand characters and handles optional positive and negative signs.
+• Magnitude Comparison: Compares large numbers to determine arithmetic operations and result signs.
 
-### 2. Number Conversion
+## 💡 Concepts Applied
 
-• Converts each operand from a command-line string into individual digits.
+• Data Structures and Algorithms (DSA)
 
-• Uses the digit_to_list() function to insert digits into a Doubly Linked List.
+• Doubly Linked Lists (DLL)
 
-• Maintains separate head and tail pointers for both operands.
+• Dynamic Memory Allocation
 
-### 3. Arithmetic Operations
+• Pointers and Structures
 
-• Addition: Traverses both linked lists from tail to head, adds corresponding digits, manages carry, and inserts result digits at the beginning of the result list.
+• Algorithm Design and Problem Solving
 
-• Subtraction: Performs digit-by-digit subtraction from right to left, handles borrowing, and constructs the result using a Doubly Linked List.
+• Command-Line Argument Handling
 
-• Multiplication: Uses partial products, digit multiplication, positional shifting, and addition to calculate the final result.
+• Modular Programming
 
-• Division: Uses a partial dividend and repeated subtraction to determine quotient digits while maintaining the final remainder.
+• Arithmetic Algorithms
 
-### 4. Result Representation
+• Memory Management
 
-• Stores arithmetic results
+## 💻 Technology Stack
+
+• Programming Language: C
+
+• Data Structure: Doubly Linked List
+
+• Compiler: GCC
+
+• Version Control: Git and GitHub
+
+## 🎯 Learning Outcomes
+
+This project provided practical experience in applying Data Structures and Algorithms to solve large-number arithmetic problems.
+
+It strengthened my understanding of Doubly Linked Lists, dynamic memory allocation, pointer manipulation, and algorithm design.
+
+Implementing arithmetic operations at the digit level helped me understand how mathematical operations can be translated into efficient data structure-based algorithms.
+
+The project also improved my logical thinking, problem-solving, debugging, and memory management skills.
+
+## 👤 Author
+
+Kavya
+
+• GitHub: https://github.com/Kavya-0703
+
+• Project: Arbitrary Precision Calculator (APC)
+
+• Domain: Data Structures and Algorithms
+
+• Programming Language: C
+
+---
+
+⭐ If you find this project useful, feel free to explore the source code and share your feedback.
